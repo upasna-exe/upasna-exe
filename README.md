@@ -1,5 +1,45 @@
 ## Hi there 👋
 
+<h1 align="center">Hi 👋, I'm Upasna </h1>
+<h3 align="center">BCA Student | Aspiring Software Developer 🚀</h3>
+
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=500&lines=Welcome+to+my+GitHub!;Learning+Programming;Building+New+Projects" />
+</p>
+
+---
+
+### 👨‍💻 About Me
+
+- 🎓 BCA First Year Student
+- 🌱 Currently learning C and Java
+- 💻 Interested in Software Development
+- 🚀 Building projects and learning new technologies
+- 🎯 Goal: Become a Professional Developer
+
+### 🛠️ Languages & Tools
+
+<p>
+<img src="https://skillicons.dev/icons?i=c,java,html,css,git,github,vscode" />
+</p>
+
+### 📊 GitHub Stats
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Upasna-exe&show_icons=true&theme=tokyonight)
+
+### 🔥 Contribution Streak
+
+![GitHub Streak](https://streak-stats.demolab.com?user=upasna-exe&theme=tokyonight)
+
+---
+
+### 🌐 Connect With Me
+
+- GitHub: https://github.com/upasna-exe
+
+<p align="center">
+  ⭐ Thanks for visiting my profile!
+</p>
 <!--
 **upasna-exe/upasna-exe** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
