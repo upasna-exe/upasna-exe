@@ -22,11 +22,8 @@
 <p>
 <img src="https://skillicons.dev/icons?i=c,java,html,css,git,github,vscode" />
 </p>
-## 📊 GitHub Statistics
-
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Upasna-exe&show_icons=true&theme=tokyonight&hide_border=true&border_radius=15" height="180" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Upasna-exe&layout=compact&theme=tokyonight&hide_border=true&border_radius=15" height="180" />
+  <img src="https://komarev.com/ghpvc/?username=Upasna-exe&label=Profile%20Views&color=blueviolet&style=for-the-badge" />
 </p>
 
 ### 🔥 Contribution Streak
