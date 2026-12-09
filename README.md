@@ -22,7 +22,6 @@
 <p>
 <img src="https://skillicons.dev/icons?i=c,java,html,css,git,github,vscode" />
 </p>
-
 ### 📊 GitHub Stats
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Upasna-exe&show_icons=true&theme=tokyonight)
