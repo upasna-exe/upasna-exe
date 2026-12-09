@@ -22,9 +22,7 @@
 <p>
 <img src="https://skillicons.dev/icons?i=c,java,html,css,git,github,vscode" />
 </p>
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Upasna-exe&label=Profile%20Views&color=blueviolet&style=for-the-badge" />
-</p>
+
 
 ### 🔥 Contribution Streak
 
